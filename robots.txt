@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+#DaumWebMasterTool:78b979704bf9a36706acc4b7bfaeec6ccffaf001e510b67cb47c8fea163017b6:m1kAuN4/ycfn4VlxFsfN/g==
