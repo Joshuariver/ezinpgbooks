@@ -1,0 +1,4 @@
+# 저장소에는 두되 홈페이지에서는 열리지 않게 한다
+exclude:
+  - README.md
+  - GLOSSARY.md
